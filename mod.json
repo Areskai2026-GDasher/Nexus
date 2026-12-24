@@ -1,0 +1,100 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "ios": "2.2091",
+    "win": "2.2091"
+  },
+  "id": "gdasherw0rl4.nexus-gd",
+  "name": "Nexus",
+  "version": "v1.0.0"
+  "developer": "GDasherW0RL4",
+  "description": "NexusGD, Improvement Mod!",
+  "dependencies": {
+    "geode.node-ids": {
+      "version": ">=v1.24.1",
+      "required": true
+    },
+    "gdasherw0rl4.versus-api": {
+      "version": "v1.0.0",
+      "required": false
+    }
+  },
+  "settings": {
+    "bypass": {
+      "type": "title",
+      "name": "Bypass"
+    },
+    "unlock-icon": {
+      "type": "bool",
+      "name": "Unlock All Icons",
+      "default": false
+    },
+    "unlock-gauntlet": {
+      "type": "bool",
+      "name": "Unlock All Gauntlets",
+      "default": false
+    },
+    "unlock-path": {
+      "type": "bool",
+      "name": "Unlock All Paths",
+      "default": false
+    },
+    "bypass-song-limit": {
+      "type": "bool",
+      "name": "Bypass Song Limit",
+      "default": false
+    },
+    "unlock-vault": {
+      "type": "bool",
+      "name": "Unlock All Vaults",
+      "default": false
+    },
+    "cheats": {
+      "type": "title",
+      "name": "Cheats"
+    },
+    "noclip": {
+      "type": "bool",
+      "name": "Noclip",
+      "default": false
+    },
+
+    "speedhack": {
+      "type": "float",
+      "name": "Speedhack",
+      "min": 0.0001,
+      "max": 100,
+      "default": 1
+    },
+    "enable-speedhack": {
+      "type": "bool",
+      "name": "Enable Speedhack",
+      "default": false
+    },
+    "editor": {
+      "type": "title",
+      "name": "Editor"
+    },
+    "pinch-to-zoom": {
+      "type": "bool",
+      "name": "Pinch To Zoom",
+      "default": true
+    },
+    "quick-group-assign": {
+      "type": "keybind",
+      "name": "Assign Groups",
+      "description": "Assign Groups: Keybind + Group Number",
+      "default": "g"
+    }
+  },
+  "links": {
+    "source": "https://github.com/Areskai2026-GDasher/Nexus",
+    "community": "https://discord.gg/cWmSja4ZR"
+  },
+  "tags": [
+    "Online",
+    "Editor",
+    "Customization",
+    "Utility"
+  ]
+}
