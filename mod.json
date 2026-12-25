@@ -7,7 +7,7 @@
   "id": "gdasherw0rl4.nexus-gd",
   "name": "Nexus",
   "version": "v1.0.0",
-  "developer": "GDasherW0RL4",
+  "developers": "GDasherW0RL4",
   "description": "NexusGD, Improvement Mod!",
   "dependencies": {
     "geode.node-ids": {
@@ -36,7 +36,7 @@
     },
     "versus": {
       "type": "bool",
-      "name": "Enabe Versus Mode",
+      "name": "Enable Versus Mode",
       "default": true
     },
     "bypass": {
