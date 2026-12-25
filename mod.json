@@ -6,7 +6,7 @@
   },
   "id": "gdasherw0rl4.nexus-gd",
   "name": "Nexus",
-  "version": "v1.0.0"
+  "version": "v1.0.0",
   "developer": "GDasherW0RL4",
   "description": "NexusGD, Improvement Mod!",
   "dependencies": {
@@ -20,9 +20,39 @@
     }
   },
   "settings": {
+    "general": {
+      "type": "title",
+      "name": "General"
+    },
+    "safe-mode": {
+      "type": "bool",
+      "name": "Safe Mode",
+      "default": false
+    },
+    "auto-safe-mode": {
+      "type": "bool",
+      "name": "Auto Safe Mode",
+      "default": true
+    },
+    "versus": {
+      "type": "bool",
+      "name": "Enabe Versus Mode",
+      "default": true
+    },
     "bypass": {
       "type": "title",
       "name": "Bypass"
+    },
+    "verify-bypass": {
+      "type": "bool",
+      "name": "Verify Bypass",
+      "description": "Auto Verify's Levels",
+      "default": false
+    },
+    "unlock-color": {
+      "type": "bool",
+      "name": "Unlock All Colors",
+      "default": false
     },
     "unlock-icon": {
       "type": "bool",
@@ -42,6 +72,11 @@
     "bypass-song-limit": {
       "type": "bool",
       "name": "Bypass Song Limit",
+      "default": false
+    },
+    "bypass-scroll-limit": {
+      "type": "bool",
+      "name": "Bypass Scroll Limit",
       "default": false
     },
     "unlock-vault": {
